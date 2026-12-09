@@ -130,7 +130,7 @@ WTYCZKI = [
         "sklep": "https://play.google.com/store/apps/details?id=com.snipertak.plugin",
         "pl": {
             "nazwa": "SniperTAK",
-            "podtytul": "Wtyczka ATAK-CIV 5.5 i nowszych",
+            "podtytul": "Wtyczka ATAK-CIV 5.5 i nowszych oraz TAKX 5.8",
             "stan": "W Google Play",
             "skrot": (
                 "Kalkulator balistyczny wbudowany w mapę ATAK-a. Liczy poprawkę na odległość "
@@ -164,12 +164,35 @@ WTYCZKI = [
                   "wynosi najwyżej 1 %.",
                   "Ten sam silnik liczy w aplikacjach SniperKIT i Ułan oraz w urządzeniu "
                   "sniperSticky."]),
+                ("Wersja na komputer: TAKX na Ubuntu",
+                 ["TAKX to klient TAK na komputer, dla Windows i Linuksa. Wersja SniperTAK "
+                  "dla TAKX 5.8 służy do planowania nastaw przed wyjściem w teren. Stanowisko "
+                  "i cele wskazujesz kliknięciem na mapie. Dla każdego celu wtyczka podaje "
+                  "odległość, azymut, kąt terenu, nastawy w MIL albo MOA i czas lotu. Tabelę "
+                  "zapisuje do pliku CSV.",
+                  "Silnik balistyczny jest ten sam co na telefonie. Profile broni przenosisz "
+                  "plikiem CSV wyeksportowanym z wtyczki ATAK. Wiatr podajesz raz dla całej "
+                  "tabeli jako kierunek, z którego wieje, a wtyczka przelicza go osobno dla "
+                  "każdego celu. Wersja na komputer nie łączy się z urządzeniami Bluetooth.",
+                  "Instalacja na Ubuntu:",
+                  ("lista", [
+                      "Pobierz z tak.gov instalator TAKX dla Linuksa "
+                      "(takx-unix-jdk17-5.8.0.sh). Pobranie wymaga konta na tak.gov.",
+                      "Zainstaluj TAKX poleceniem: sudo sh takx-unix-jdk17-5.8.0.sh",
+                      "Zamknij TAKX, jeśli działa. TAKX wczytuje wtyczki tylko przy starcie.",
+                      "Skopiuj plik plugin.snipertak-0.1.0.jar do katalogu plugins "
+                      "w katalogu instalacji TAKX.",
+                      "Uruchom TAKX. Otwórz zakładkę Plugins, kliknij ikonę Plugins, zaznacz "
+                      "sniperTAK i kliknij Start. Panel otworzy się po prawej stronie okna.",
+                  ]),
+                  "Wersja 0.1.0 jest testowa. Plik wtyczki wyślę na prośbę: napisz przez "
+                  "stronę Kontakt."]),
             ],
             "polityka": "https://uirapuru.github.io/sniperTAK/privacy-policy.html",
         },
         "en": {
             "nazwa": "SniperTAK",
-            "podtytul": "Plugin for ATAK-CIV 5.5 and newer",
+            "podtytul": "Plugin for ATAK-CIV 5.5 and newer, and TAKX 5.8",
             "stan": "On Google Play",
             "skrot": (
                 "A ballistic calculator built into the ATAK map. It computes range and wind "
@@ -202,6 +225,30 @@ WTYCZKI = [
                   "most.",
                   "The same engine runs in the SniperKIT and Ułan apps and in the "
                   "sniperSticky device."]),
+                ("Desktop version: TAKX on Ubuntu",
+                 ["TAKX is the desktop TAK client for Windows and Linux. SniperTAK for "
+                  "TAKX 5.8 is meant for planning firing solutions before going to the field. "
+                  "You click the firing position and the targets on the map. For each target "
+                  "the plugin shows range, bearing, terrain angle, elevation and windage in MIL "
+                  "or MOA, and time of flight. The table can be saved as a CSV file.",
+                  "The ballistic engine is the same as on the phone. Rifle profiles move over "
+                  "in a CSV file exported from the ATAK plugin. You enter the wind once for the "
+                  "whole table, as the direction it blows from, and the plugin converts it for "
+                  "each target. The desktop version does not connect to Bluetooth devices.",
+                  "Installing on Ubuntu:",
+                  ("lista", [
+                      "Download the TAKX installer for Linux (takx-unix-jdk17-5.8.0.sh) from "
+                      "tak.gov. You need a tak.gov account.",
+                      "Install TAKX with: sudo sh takx-unix-jdk17-5.8.0.sh",
+                      "Close TAKX if it is running. TAKX loads plugins only at startup.",
+                      "Copy plugin.snipertak-0.1.0.jar into the plugins folder of the TAKX "
+                      "installation.",
+                      "Start TAKX. Open the Plugins tab, click the Plugins icon, select "
+                      "sniperTAK and click Start. The panel opens on the right side of the "
+                      "window.",
+                  ]),
+                  "Version 0.1.0 is a test release. I send the plugin file on request: write "
+                  "to me through the Contact page."]),
             ],
             "polityka": "https://uirapuru.github.io/sniperTAK/privacy-policy.html",
         },

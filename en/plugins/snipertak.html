@@ -29,7 +29,7 @@
   <span class="stan">On Google Play</span>
   <h1>SniperTAK</h1>
   <p class="wersja">Version 0.11.1 · 26 October 2026</p>
-  <p class="podtytul">Plugin for ATAK-CIV 5.5 and newer</p>
+  <p class="podtytul">Plugin for ATAK-CIV 5.5 and newer, and TAKX 5.8</p>
   <p>A ballistic calculator built into the ATAK map. It computes range and wind corrections, accounts for density altitude, and plots an observation post.</p>
   <p><a class="pobierz" href="https://play.google.com/store/apps/details?id=com.snipertak.plugin">Get it on Google Play</a></p>
 <h2>Why it exists</h2>
@@ -44,6 +44,12 @@
 <h2>Recent changes</h2>
 <p>Version 0.11 added a table-based G7 drag model, a correction for uphill and downhill shots, and Coriolis computed as a full vector. I checked the results against an independent program: elevation differs by 1 % at most.</p>
 <p>The same engine runs in the SniperKIT and Ułan apps and in the sniperSticky device.</p>
+<h2>Desktop version: TAKX on Ubuntu</h2>
+<p>TAKX is the desktop TAK client for Windows and Linux. SniperTAK for TAKX 5.8 is meant for planning firing solutions before going to the field. You click the firing position and the targets on the map. For each target the plugin shows range, bearing, terrain angle, elevation and windage in MIL or MOA, and time of flight. The table can be saved as a CSV file.</p>
+<p>The ballistic engine is the same as on the phone. Rifle profiles move over in a CSV file exported from the ATAK plugin. You enter the wind once for the whole table, as the direction it blows from, and the plugin converts it for each target. The desktop version does not connect to Bluetooth devices.</p>
+<p>Installing on Ubuntu:</p>
+<ul><li>Download the TAKX installer for Linux (takx-unix-jdk17-5.8.0.sh) from tak.gov. You need a tak.gov account.</li><li>Install TAKX with: sudo sh takx-unix-jdk17-5.8.0.sh</li><li>Close TAKX if it is running. TAKX loads plugins only at startup.</li><li>Copy plugin.snipertak-0.1.0.jar into the plugins folder of the TAKX installation.</li><li>Start TAKX. Open the Plugins tab, click the Plugins icon, select sniperTAK and click Start. The panel opens on the right side of the window.</li></ul>
+<p>Version 0.1.0 is a test release. I send the plugin file on request: write to me through the Contact page.</p>
 <h2>Screenshots</h2><div class="zrzuty"><img src="../../media/wtyczki/snipertak-1.jpg" alt="" loading="lazy"><img src="../../media/wtyczki/snipertak-2.jpg" alt="" loading="lazy"><img src="../../media/wtyczki/snipertak-3.jpg" alt="" loading="lazy"></div>
 <p><a href="https://github.com/uirapuru/SniperTakPlugin">Source code</a> · <a href="https://uirapuru.github.io/sniperTAK/privacy-policy.html">App privacy policy</a></p>
   <p><a href="../../en/index.html">← Back to the home page</a></p>

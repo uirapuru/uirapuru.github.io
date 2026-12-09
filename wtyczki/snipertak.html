@@ -29,7 +29,7 @@
   <span class="stan">W Google Play</span>
   <h1>SniperTAK</h1>
   <p class="wersja">Wersja 0.11.1 · 26 października 2026</p>
-  <p class="podtytul">Wtyczka ATAK-CIV 5.5 i nowszych</p>
+  <p class="podtytul">Wtyczka ATAK-CIV 5.5 i nowszych oraz TAKX 5.8</p>
   <p>Kalkulator balistyczny wbudowany w mapę ATAK-a. Liczy poprawkę na odległość i wiatr, uwzględnia gęstość wysokości, rysuje punkt obserwacyjny.</p>
   <p><a class="pobierz" href="https://play.google.com/store/apps/details?id=com.snipertak.plugin">Pobierz z Google Play</a></p>
 <h2>Po co to jest</h2>
@@ -44,6 +44,12 @@
 <h2>Ostatnie zmiany</h2>
 <p>Wersja 0.11 dostała model oporu G7 liczony z tablicy, poprawkę na strzał pod kątem w górę i w dół oraz efekt Coriolisa liczony jako pełny wektor. Wyniki sprawdziłem niezależnym programem: różnica w nastawie pionowej wynosi najwyżej 1 %.</p>
 <p>Ten sam silnik liczy w aplikacjach SniperKIT i Ułan oraz w urządzeniu sniperSticky.</p>
+<h2>Wersja na komputer: TAKX na Ubuntu</h2>
+<p>TAKX to klient TAK na komputer, dla Windows i Linuksa. Wersja SniperTAK dla TAKX 5.8 służy do planowania nastaw przed wyjściem w teren. Stanowisko i cele wskazujesz kliknięciem na mapie. Dla każdego celu wtyczka podaje odległość, azymut, kąt terenu, nastawy w MIL albo MOA i czas lotu. Tabelę zapisuje do pliku CSV.</p>
+<p>Silnik balistyczny jest ten sam co na telefonie. Profile broni przenosisz plikiem CSV wyeksportowanym z wtyczki ATAK. Wiatr podajesz raz dla całej tabeli jako kierunek, z którego wieje, a wtyczka przelicza go osobno dla każdego celu. Wersja na komputer nie łączy się z urządzeniami Bluetooth.</p>
+<p>Instalacja na Ubuntu:</p>
+<ul><li>Pobierz z tak.gov instalator TAKX dla Linuksa (takx-unix-jdk17-5.8.0.sh). Pobranie wymaga konta na tak.gov.</li><li>Zainstaluj TAKX poleceniem: sudo sh takx-unix-jdk17-5.8.0.sh</li><li>Zamknij TAKX, jeśli działa. TAKX wczytuje wtyczki tylko przy starcie.</li><li>Skopiuj plik plugin.snipertak-0.1.0.jar do katalogu plugins w katalogu instalacji TAKX.</li><li>Uruchom TAKX. Otwórz zakładkę Plugins, kliknij ikonę Plugins, zaznacz sniperTAK i kliknij Start. Panel otworzy się po prawej stronie okna.</li></ul>
+<p>Wersja 0.1.0 jest testowa. Plik wtyczki wyślę na prośbę: napisz przez stronę Kontakt.</p>
 <h2>Zrzuty ekranu</h2><div class="zrzuty"><img src="../media/wtyczki/snipertak-1.jpg" alt="" loading="lazy"><img src="../media/wtyczki/snipertak-2.jpg" alt="" loading="lazy"><img src="../media/wtyczki/snipertak-3.jpg" alt="" loading="lazy"></div>
 <p><a href="https://github.com/uirapuru/SniperTakPlugin">Kod źródłowy</a> · <a href="https://uirapuru.github.io/sniperTAK/privacy-policy.html">Polityka prywatności aplikacji</a></p>
   <p><a href="../index.html">← Wróć na stronę główną</a></p>
